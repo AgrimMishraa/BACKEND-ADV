@@ -22,6 +22,7 @@ app.get("/", (req, res) => {
 app.post("/create", async (req, res) => {
 
     const { name, email, password } = req.body
+    // ye line is used to delete the cache of all users when a new user is created, so that the next time we fetch all users, we get the updated list from the database and store it in redis again.
     await redis.del("user:all")
     const user = await User.create({
         name, email, password
