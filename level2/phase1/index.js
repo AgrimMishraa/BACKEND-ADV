@@ -23,7 +23,7 @@ app.post("/create", async (req, res) => {
 
     const { name, email, password } = req.body
     // ye line is used to delete the cache of all users when a new user is created, so that the next time we fetch all users, we get the updated list from the database and store it in redis again.
-    
+
     await redis.del("user:all")
     const user = await User.create({
         name, email, password
@@ -56,7 +56,8 @@ app.get("/get-with-redis", async (req, res) => {
 
     return res.json(user)
 })
-
+// ye api is used to fetch a single user from redis if present otherwise fetch from db and store in redis
+// otp generation and verification using redis
 app.post("/send-otp", async (req, res) => {
     const { email } = req.body
 
@@ -66,6 +67,7 @@ app.post("/send-otp", async (req, res) => {
     return res.json({ otp })
 
 })
+// otp verification
 app.post("/verify-otp", async (req, res) => {
     const { email, otp } = req.body
 
