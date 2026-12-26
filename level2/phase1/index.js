@@ -57,6 +57,7 @@ app.get("/get-with-redis", async (req, res) => {
     return res.json(user)
 })
 // ye api is used to fetch a single user from redis if present otherwise fetch from db and store in redis and ye otp fetch hai jo ki user ke email ke sath store hoga redis me aur 30 sec ke liye valid hoga and agar user ne otp verify kar diya to redis se delete ho jayega and agar user ne otp verify nahi kiya to 30 sec ke baad otp expire ho jayega and agar user ne galat otp dala to bhi redis me se delete nahi hoga and user ko error message milega ki incorrect otp
+
 // otp generation and verification using redis
 app.post("/send-otp", async (req, res) => {
     const { email } = req.body
