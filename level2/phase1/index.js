@@ -82,7 +82,7 @@ app.post("/verify-otp", async (req, res) => {
     if (cachedOtp != otp) {
         return res.status(400).json({ "message": "incorrect otp" })
     }
-
+// this is the auto delet e of otp from redis after successful verification
     await redis.del(`otp:${email}`)
     return res.json({ message: "otp verified" })
 
