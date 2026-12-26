@@ -1,4 +1,4 @@
-import { Queue, Worker } from "bullmq";
+import { Worker } from "bullmq";
 import Redis from "ioredis";
 import sendEmail from "./lib/sendEmail.js";
 
