@@ -39,7 +39,7 @@ app.get("/get",rateLimitter,async (req, res) => {
     return res.json(user)
 })
 
-// just api fetch from redis if data is present in redis otherwise fetch from db and store in redis 
+// just api fetch from redis if data is present in redis otherwise fetch from db and store in redis
 
 app.get("/get-with-redis", async (req, res) => {
     const cached = await redis.get("user:all")
