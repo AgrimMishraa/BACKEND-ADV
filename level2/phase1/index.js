@@ -1,9 +1,10 @@
-import dotenv from "dotenv"
 import express from "express"
-import Redis from "ioredis"
+import dotenv from "dotenv"
 import connectDb from "./lib/db.js"
-import rateLimitter from "./middleware/ratelimit.js"
 import User from "./model/user.model.js"
+import Redis from "ioredis"
+import rateLimitter from "./middleware/ratelimit.js"
+import sendEmail from "./lib/sendEmail.js"
 import emailQueue from "./queue.js"
 dotenv.config()
 
