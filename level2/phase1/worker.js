@@ -5,7 +5,8 @@ import sendEmail from "./lib/sendEmail.js";
 const connection=new Redis("redis://localhost:6379",{
     maxRetriesPerRequest:null
 })
-
+// yeh worker hai jo ki emailQueue me job ko process karega aur email bhejega, aur ye background me chalega aur api response time ko kam karega.
+// synatax inska ha pehle queue ka naam, dusre me job ka naam aur tisre me job ka data aur chauthe me connection object radis url ke sath aur maxRetriesPerRequest ko null kar diya hai taki agar redis down ho jaye to bhi job ko retry na kare aur error throw kare.
 const worker=new Worker("emailQueue",async (job)=>{
 console.log("job started")    
 const email=job.data.email
