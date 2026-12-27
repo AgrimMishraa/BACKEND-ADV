@@ -28,7 +28,7 @@ app.post("/create", async (req, res) => {
     const user = await User.create({
         name, email, password
     })
-
+    // await sendmail() // this is for sending email without using bullmq and redis queue, but now we are using bullmq and redis queue for sending email in background so that the api response time is less and user can get the response quickly.
     await emailQueue.add("send-email",{email})
 
     return res.json(user)
