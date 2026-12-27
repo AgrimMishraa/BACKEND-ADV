@@ -2,7 +2,7 @@ import { redis } from "../index.js"
 
 
 const rateLimitter=async (req,res,next)=>{
- const ip=req.ip
+const ip=req.ip
  const key=`rate_limit:${ip}`
  const requests=await redis.incr(key) 
  if(requests==1){
