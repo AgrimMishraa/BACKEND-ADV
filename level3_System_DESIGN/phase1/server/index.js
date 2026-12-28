@@ -1,10 +1,9 @@
-import express from "express"
 import dotenv from "dotenv"
-import connectDb from "./lib/db.js"
-import User from "./model/user.model.js"
+import express from "express"
 import Redis from "ioredis"
+import connectDb from "./lib/db.js"
 import rateLimitter from "./middleware/ratelimit.js"
-import sendEmail from "./lib/sendEmail.js"
+import User from "./model/user.model.js"
 import emailQueue from "./queue.js"
 dotenv.config()
 
@@ -20,7 +19,7 @@ app.use(express.json())
 app.get("/", (req, res) => {
     return res.status(200).json({ message: `hello from ${process.env.SERVER_NAME}` })
 })
-
+//server name is server1, server2, server3. so when we hit the endpoint /create or /get or /get-with-redis, it will be load balanced between these servers by nginx. so if we hit the endpoint /create, it will be handled by server1, then next time it will be handled by server2 and then server3 and then again server1 and so on. this is how load balancing works.
 app.post("/create", async (req, res) => {
 
     const { name, email, password } = req.body
