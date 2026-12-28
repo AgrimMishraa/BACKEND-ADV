@@ -16,6 +16,10 @@ pehle ek file banta ha nginx naam se jo bana hua ha usse connect hota ha conatin
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf
       (- local mchine path : container m path)  
 
-      TOH YE DOCKER SE CHALANE KE LIYE NGIX KO :---
-      
+      ## TOH YE DOCKER SE CHALANE KE LIYE NGIX KO :---
+      - yeha nginx direct nahi chlta ha iske liye docker lagta ha so , install docker 
+      - docker exec -it container_name bash
+      - ls
+      - cd etc // ye ek folder h 
+      -cd n
 
