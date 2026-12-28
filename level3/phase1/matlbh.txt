@@ -1,0 +1,2 @@
+yeah jo ha ki ye run hoga conatiner by the cmd 
+docker compose up 
