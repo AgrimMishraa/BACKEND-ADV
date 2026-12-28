@@ -21,5 +21,9 @@ pehle ek file banta ha nginx naam se jo bana hua ha usse connect hota ha conatin
       - docker exec -it container_name bash
       - ls
       - cd etc // ye ek folder h 
-      -cd n
+      -cd nginx // folder 
+      -ls
+      -nginx.conf //folder 
+      - cat ngix.conf // print karne ke liye 
+      
 
