@@ -25,5 +25,6 @@ pehle ek file banta ha nginx naam se jo bana hua ha usse connect hota ha conatin
       -ls
       -nginx.conf //folder 
       - cat ngix.conf // print karne ke liye 
+      - phir doc volume bananna ( local machine map karna host machine se )
       
 
