@@ -8,4 +8,4 @@ services:
      
 yeah jo ha ki ye run hoga conatiner by the cmd 
 docker compose up 
-volumes yaha pr 
+volumes yaha pr files connect krte h via local machines to the docker container 
