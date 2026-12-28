@@ -9,7 +9,7 @@ services:
 yeah jo ha ki ye run hoga conatiner by the cmd 
 docker compose up 
 volumes yaha pr files connect krte h via local machines to the docker container 
-pehle ek file banta ha nginx naam se jo bana hua ha usse 
+pehle ek file banta ha nginx naam se jo bana hua ha usse connect hota ha conatiner ka toh -- dondo ka path  ( Like ---C:\Users\samee\Desktop\Advanced-Backend\level3\phase1\nginx) 
   volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf
       (- host mchine path : local m path)
