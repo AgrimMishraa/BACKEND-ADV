@@ -166,7 +166,7 @@ app.post("/ai", async (req, res) => {
 LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI
 real time data ( like acces the weather) toh llm ke pass tool call krdenge jo real time data leke aaega
 
-like 
+like llm ko if pata aha toh woh answer kar dega if nahi pata ha toh real time mai WEB SEARCH TOOL is leke aaega llm se usko proper structure kareag ar user ko response dega
  
  npm install @langchain/langgraph @langchain/core
 
