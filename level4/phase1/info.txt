@@ -50,6 +50,8 @@ lanchain ka use kr ke hamko jyada change nahi krna ho ta ha for code cahnge ar h
 
 with lanchanin -----
 
+// isme jo ha ki api key apne aap fetch kr leta ha yeha
+
 import { GoogleGenAI } from "@google/genai"
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai"
 
