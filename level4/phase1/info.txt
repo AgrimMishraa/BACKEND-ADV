@@ -11,6 +11,8 @@ ar dikkat ye ha ki data memory m  store nahi kar raha har baar new memomry pichl
 
 //without Langchain
 
+import { GoogleGenAI } from "@google/genai"
+
 // const ai = new GoogleGenAI({
 //     apiKey: process.env.GEMINI_API_KEY
 // })
