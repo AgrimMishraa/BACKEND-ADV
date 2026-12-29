@@ -86,6 +86,10 @@ app.listen(3000, () => {
 
 2.nmodel with grok
 
+npm install express dotenv 
+@langchain/groq 
+@langchain/core
+
 import express from "express";
 import dotenv from "dotenv";
 import { ChatGroq } from "@langchain/groq";
