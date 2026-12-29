@@ -36,9 +36,7 @@ app.use(express.json())
 //     return res.status(200).json({ "ai:": response.text })
 // })
 
-//with langchain
-
-
+//with langchain-------------------------------------------------------------------------------------------------------------
 const tool = new TavilySearch({
     maxResults: 5,
     topic: "general",
