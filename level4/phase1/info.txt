@@ -164,7 +164,9 @@ app.post("/ai", async (req, res) => {
 ///-------------------- LANGRAPH---------------
 
 LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI
-real time data ( like acces the weather) toh llm ke pass tool call krdenge jo real time data leke aaega 
+real time data ( like acces the weather) toh llm ke pass tool call krdenge jo real time data leke aaega
+
+like 
  
  npm install @langchain/langgraph @langchain/core
 
