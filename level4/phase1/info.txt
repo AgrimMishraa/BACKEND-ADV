@@ -80,3 +80,17 @@ import { Annotation, MemorySaver, MessagesAnnotation, StateGraph } from "@langch
 import { ChatGroq } from "@langchain/groq"
 
 
+const llm = new ChatGroq({
+  model: "llama-3.3-70b-versatile"
+});
+
+app.post("/ai", async (req, res) => {
+  const { input } = req.body;
+
+  const response = await llm.invoke(input);
+
+  return res.status(200).json({ "ai:": response.content });
+});
+```[cite: 1]
+
+*(Note: In the screenshot, `"ai:"` has a trailing colon inside the key—you likely want `"ai": response.content` instead.)*[cite: 1]
