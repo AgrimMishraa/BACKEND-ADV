@@ -167,6 +167,10 @@ LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI
 real time data ( like acces the weather) toh llm ke pass tool call krdenge jo real time data leke aaega
 
 like llm ko if pata aha toh woh answer kar dega if nahi pata ha toh real time mai WEB SEARCH TOOL is leke aaega llm se usko proper structure kareag ar user ko response dega
+
+toh issi chiz ko karne ke liye langrapgh ha
+ai workflow ko graph ke dwara reprsnt karta ha
+
  
  npm install @langchain/langgraph @langchain/core
 
