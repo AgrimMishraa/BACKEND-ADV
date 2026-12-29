@@ -11,7 +11,7 @@ const app = express()
 const port = 5000
 app.use(express.json())
 
-//without Langchain------------------------------------------------------------------------------------------
+//without Langchain---------------------------------------------------------------------------------------------------------------
 
 // const ai = new GoogleGenAI({
 //     apiKey: process.env.GEMINI_API_KEY
