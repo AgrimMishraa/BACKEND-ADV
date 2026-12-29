@@ -169,7 +169,11 @@ real time data ( like acces the weather) toh llm ke pass tool call krdenge jo re
 like llm ko if pata aha toh woh answer kar dega if nahi pata ha toh real time mai WEB SEARCH TOOL is leke aaega llm se usko proper structure kareag ar user ko response dega
 
 toh issi chiz ko karne ke liye langrapgh ha
-ai workflow ko graph ke dwara reprsnt karta ha
+ai workflow ko langraph ke dwara reprsnt karta ha
+upar jo discuss kiye gay ha method data fetch ke usko ye dekhta ha reprsnt karta ha
+
+start kaise hoga ye 
+
 
  
  npm install @langchain/langgraph @langchain/core
