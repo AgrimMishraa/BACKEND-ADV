@@ -54,22 +54,31 @@ with lanchanin -----
 
 1.model with gemini
 
-import { Annotation, MemorySaver, MessagesAnnotation, StateGraph } from "@langchain/langgraph"
+import express from "express";
+import dotenv from "dotenv";
+import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 
-import { GoogleGenAI } from "@google/genai"
-import { ChatGoogleGenerativeAI } from "@langchain/google-genai"
+dotenv.config();
 
-const llm=new ChatGoogleGenerativeAI({
-    model:"gemini-2.5-pro"
-})
+const app = express();
+app.use(express.json()); // Required to parse JSON req.body
+
+const llm = new ChatGoogleGenerativeAI({
+  model: "gemini-2.5-flash",
+  apiKey: process.env.GOOGLE_API_KEY, // Optional if GOOGLE_API_KEY is in .env
+});
 
 app.post("/ai", async (req, res) => {
-    const { input } = req.body
+  const { input } = req.body;
 
-    const response=await llm.invoke(input) // invoke karna padhta ha 
+  const response = await llm.invoke(input);
 
-    return res.status(200).json({ "ai:": response.text })
-})
+  return res.status(200).json({ ai: response.content });
+});
+
+app.listen(3000, () => {
+  console.log("Server running on http://localhost:3000");
+});
 
 2.nmodel with grok
 
