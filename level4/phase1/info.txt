@@ -164,7 +164,7 @@ app.post("/ai", async (req, res) => {
 ///-------------------- LANGRAPH---------------
 
 LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI
-
+real time data ( like acces the weather) toh 
  
  npm install @langchain/langgraph @langchain/core
 
