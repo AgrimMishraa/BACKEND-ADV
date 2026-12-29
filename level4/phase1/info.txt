@@ -73,15 +73,18 @@ app.post("/ai", async (req, res) => {
 
 2.nmodel with grok
 
-import { ChatGroq } from "@langchain/groq"
+import express from "express";
+import dotenv from "dotenv";
+import { ChatGroq } from "@langchain/groq";
 
-import { Annotation, MemorySaver, MessagesAnnotation, StateGraph } from "@langchain/langgraph"
+dotenv.config();
 
-import { ChatGroq } from "@langchain/groq"
-
+const app = express();
+app.use(express.json()); // Required to parse req.body
 
 const llm = new ChatGroq({
-  model: "llama-3.3-70b-versatile"
+  model: "llama-3.3-70b-versatile",
+  apiKey: process.env.GROQ_API_KEY, // Optional if GROQ_API_KEY is in .env
 });
 
 app.post("/ai", async (req, res) => {
@@ -89,8 +92,9 @@ app.post("/ai", async (req, res) => {
 
   const response = await llm.invoke(input);
 
-  return res.status(200).json({ "ai:": response.content });
+  return res.status(200).json({ ai: response.content });
 });
-```[cite: 1]
 
-*(Note: In the screenshot, `"ai:"` has a trailing colon inside the key—you likely want `"ai": response.content` instead.)*[cite: 1]
+app.listen(3000, () => {
+  console.log("Server running on http://localhost:3000");
+});
