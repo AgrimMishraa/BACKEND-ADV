@@ -7,7 +7,7 @@ dikkat ha inse ye ah real data nahi bata paega issiliye jo ha yeha me dikkat ha 
 
 ar dikkat ye ha ki data memory m  store nahi kar raha har baar new memomry pichla bhul jaega 
 
-
+    
 
 //without Langchain
 
