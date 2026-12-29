@@ -162,3 +162,6 @@ app.post("/ai", async (req, res) => {
 
 
 ///-------------------- LANGRAPH---------------
+
+LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI 
+ 
