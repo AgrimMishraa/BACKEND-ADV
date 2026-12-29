@@ -163,7 +163,10 @@ app.post("/ai", async (req, res) => {
 
 ///-------------------- LANGRAPH---------------
 
-LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI 
+LANGCHAIN KE ANDE RHI LANGRAPH HOTA HAI
+
  
  npm install @langchain/langgraph @langchain/core
+
+
 
