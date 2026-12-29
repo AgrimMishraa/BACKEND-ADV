@@ -34,3 +34,4 @@ ar dikkat ye ha ki data memory m  store nahi kar raha har baar new memomry pichl
 //     return res.status(200).json({ "ai:": response.text })
 // })
 
+abh ham uss llm se use karenge jo real time data de ar real 
