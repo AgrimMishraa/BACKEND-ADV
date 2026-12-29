@@ -58,6 +58,8 @@ lanchain ka use kr ke hamko jyada change nahi krna ho ta ha for code cahnge ar h
 
 1.model with gemini
 
+GOOGLE_API_KEY="add your"
+
 import express from "express";
 import dotenv from "dotenv";
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
@@ -90,6 +92,9 @@ npm install express dotenv
 @langchain/groq 
 @langchain/core
 
+
+GROQ_API_KEY="add your"
+
 import express from "express";
 import dotenv from "dotenv";
 import { ChatGroq } from "@langchain/groq";
@@ -115,3 +120,5 @@ app.post("/ai", async (req, res) => {
 app.listen(3000, () => {
   console.log("Server running on http://localhost:3000");
 });
+
+// TEMPERATURE - KAM LLM UTNA SERIOUS -JYADA TOH CRETAIVE  , SERIOUSNOUS DIKHATA HA YE , RANGE(0-1) 
