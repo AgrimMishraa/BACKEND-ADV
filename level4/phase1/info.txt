@@ -3,7 +3,9 @@ sdk lena suggestion milega
 conetnt ma role bhi de sakte h ai model ko , role ke baad hota ha parts usme hogya text 
 isme kai saare role an dparts de skateh 
 
-dikkat ha inse ye ah real data nahi bata paega issiliye jo ha yeha me dikkat ha 
+dikkat ha inse ye ah real data nahi bata paega issiliye jo ha yeha me dikkat ha jabh tarin hue ha tabhi ki data ha 
+
+ar dikkat ye ha ki 
 
 //without Langchain
 
