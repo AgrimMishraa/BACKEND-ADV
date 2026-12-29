@@ -4,6 +4,7 @@ conetnt ma role bhi de sakte h ai model ko , role ke baad hota ha parts usme hog
 isme kai saare role an dparts de skateh 
 
 dikkat ha inse ye ah real data nahi bata paega issiliye jo ha yeha me dikkat ha 
+
 //without Langchain
 
 // const ai = new GoogleGenAI({
