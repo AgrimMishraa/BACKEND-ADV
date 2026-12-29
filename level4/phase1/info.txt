@@ -36,4 +36,7 @@ ar dikkat ye ha ki data memory m  store nahi kar raha har baar new memomry pichl
 
 abh ham uss llm se use karenge jo real time data de ar real time data ya ction perform kar paae usko khate ha ai agents samghuu
 
-ham log ai agents se call lagwateh h llm + realtimedata +memomry+action ko use karke 
+ham log ai agents se call lagwateh h llm + realtimedata +memomry+action ko use karke arinchizo ko use krke ai agents banwa sakte h 
+
+Langchain se ha ham banaenge is a framework with langgraph
+
