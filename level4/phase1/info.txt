@@ -73,6 +73,7 @@ app.post("/ai", async (req, res) => {
 
 2.nmodel with grok
 
+import { ChatGroq } from "@langchain/groq"
 import { Annotation, MemorySaver, MessagesAnnotation, StateGraph } from "@langchain/langgraph"
 
 import { ChatGroq } from "@langchain/groq"
