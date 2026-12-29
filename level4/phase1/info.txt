@@ -53,3 +53,16 @@ with lanchanin
 import { GoogleGenAI } from "@google/genai"
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai"
 
+const llm=new ChatGoogleGenerativeAI({
+    model:"gemini-2.5-pro"
+})
+
+app.post("/ai", async (req, res) => {
+    const { input } = req.body
+
+    const response=await llm.invoke(input)
+
+    return res.status(200).json({ "ai:": response.text })
+})
+```[cite: 2]
+
