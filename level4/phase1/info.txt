@@ -2,3 +2,28 @@ documentation pr jake dekho jaisediya ha wahi karo
 sdk lena suggestion milega 
 conetnt ma role bhi de sakte h ai model ko , role ke baad hota ha parts usme hogya text 
 
+//without Langchain
+
+// const ai = new GoogleGenAI({
+//     apiKey: process.env.GEMINI_API_KEY
+// })
+
+// app.post("/ai", async (req, res) => {
+//     const { input } = req.body
+//     const response = await ai.models.generateContent({
+//         model: "gemini-3.5-flash",
+//         contents: [
+//             {
+//                 role: "system",
+//                 parts: [{ text: "you are a assistant and your name is jarvis.if you don't know the answer then don't give incorrect answer" }]
+//             },
+//             {
+//                 role: "user",
+//                 parts: [{ text: input }]
+//             }
+//         ]
+//     })
+
+//     return res.status(200).json({ "ai:": response.text })
+// })
+
