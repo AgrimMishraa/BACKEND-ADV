@@ -60,7 +60,7 @@ const llm=new ChatGoogleGenerativeAI({
 app.post("/ai", async (req, res) => {
     const { input } = req.body
 
-    const response=await llm.invoke(input)
+    const response=await llm.invoke(input) // invoke karna padhta ha 
 
     return res.status(200).json({ "ai:": response.text })
 })
